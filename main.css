@@ -1,0 +1,9 @@
+/* Make the main controller body red */
+.ps4 .controller {
+  background-color: red !important;
+}
+
+/* Make the face buttons (X, O, etc.) green */
+.ps4 .abxy .button {
+  background-color: green !important;
+}
